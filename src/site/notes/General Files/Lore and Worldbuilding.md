@@ -501,6 +501,13 @@ The [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]] w
 - Mixed race society in [[Locations/Odessia\|Odessia]] (equality under law)
 - Human-dominated supremacy in [[Locations/Immortal Draconic Empire\|Immortal Draconic Empire]]
 - Free confederation in [[Locations/Nolunia\|Nolunia]]
+- **Barons (S44):** the lowest rank of nobility. Lords may legally take most of a village's harvest (leaving enough to replant) and men for the levy in wartime - ludicrous amounts, but not unheard of in [[Locations/Odessia\|Odessia]] (see [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]])
+
+### The North in Wartime (Session 44)
+
+- Since the civil war began, many smaller hamlets and holdings on the road north have been abandoned (empty, not destroyed), and travellers are scarcer
+- Flower symbols are carved into trees along the road far more widely than expected (see [[Organisations/Falcon Faction\|Falcon Faction]]); not every flower-like sign is Falcon - Briar Glen's rebels wear a thorned rose from [[NPCs/Lysa Throne\|Lysa Throne]]'s surname
+- Lords loyal to the Crown are squeezing their villages for coin and food for the war effort, breeding the very unrest they call rebellion
 
 ---
 
@@ -600,7 +607,7 @@ The [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]] w
 
 **Recent History:** Various royal deaths → High King assassinated → Civil war erupts → The Bane released (horn blown) → Riders of the Storm formed and join Bane Watchers
 
-**Current Campaign:** Sessions 1-43, mid-civil war; northern campaign in progress
+**Current Campaign:** Sessions 1-44, mid-civil war; northern campaign in progress
 
 - **Session 27:** Fizwidget's 1st intervention (Carnival Realm)
 - **Session 33:** Fizwidget's 2nd intervention (Winter Realm, pattern confirmed)
@@ -609,3 +616,4 @@ The [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]] w
 - **Session 41:** Dragonclaw Isle revealed as the location of "the other dragon" by the [[NPCs/Ember Vein Envoy - Unnamed\|Ember Vein Envoy - unnamed]]
 - **Session 42:** The [[NPCs/Unknown Axe Fighter\|Unknown Axe Fighter]] revealed as a Bane-wielder; four undead champions raised from the [[Locations/Thalas'Miriel Cemetery\|Thalas'Miriel Cemetery]] mausoleum and destroyed; [[NPCs/Lord Pompaduke the Third\|Lord Pompaduke the Third]] found hiding on site
 - **Session 43:** The [[Locations/Tomb of Ser Elenai\|Tomb of Ser Elenai]] found beneath the mausoleum; [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]] passes the founder's trials with the party and is granted the First Lantern's glaive; the [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]] marches with the party to [[Locations/Neverwinter\|Neverwinter]]
+- **Session 44:** On the road north the party meets riders hunting [[NPCs/Calen Thorne\|Calen Thorne]] and a Nolunian war band bound for [[Locations/Neverwinter\|Neverwinter]]; at [[Locations/Briar Glen\|Briar Glen]], [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]] kills the Crown-loyal [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]] after his duel with [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]]

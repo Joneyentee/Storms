@@ -10,6 +10,13 @@
 
 ---
 
+## Current Status (Session 44)
+
+- **Location:** Detached from the column at [[Locations/Blackthorn Hold\|Blackthorn Hold]] above [[Locations/Briar Glen\|Briar Glen]], in combat with the dead Baron's guards and [[NPCs/Corvin Ashford\|Corvin Ashford]]
+- **Allied force:** the [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]] column under [[NPCs/Ser Alric Vayne\|Ser Alric Vayne]] continues towards [[Locations/Neverwinter\|Neverwinter]] with [[NPCs/Calen Thorne\|Calen Thorne]] and [[NPCs/Guy 2\|Guy 2]]
+- **New:** [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]] killed [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]], a Crown-loyal noble, from behind after Tessell's duel - the Riders' reputation for chivalry is at stake; [[NPCs/Calen Thorne\|Calen Thorne]] is being hunted by [[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]]
+- Troops (732 + healer) remain at [[Locations/Stormhold Keep\|Stormhold Keep]]
+
 ## Current Status (Session 43)
 
 - **Location:** On the road from [[Locations/Thalas'Miriel\|Thalas'Miriel]] towards [[Locations/Neverwinter\|Neverwinter]], after [[NPCs/High Luminary Aelthir Vaelorian\|High Luminary Aelthir Vaelorian]]'s delegation

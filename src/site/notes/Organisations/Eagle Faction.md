@@ -284,6 +284,9 @@
 - Patriarch Siegfried Wildner (Evocation leader, aided defense)
 - Various knights and captains (about half tournament nobles remained)
 
+**Lost (Session 44):**
+- [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]] of [[Locations/Briar Glen\|Briar Glen]] - Crown-loyal baron who taxed and sacked his own village hunting "flower" rebels; killed by [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]], a Marshal of the North, at [[Locations/Blackthorn Hold\|Blackthorn Hold]]
+
 ### Uncommitted Nobles
 
 **Northern Territories:**

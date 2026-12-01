@@ -6,7 +6,7 @@
 
 # Campaign Reference - Quick Lookup
 
-**Last Updated:** Session 43 **Campaign:** Riders of the Storm **System:** D&D 5E **Current Party Level:** 6 (levelled Session 30)
+**Last Updated:** Session 44 **Campaign:** Riders of the Storm **System:** D&D 5E **Current Party Level:** 6 (levelled Session 30)
 
 ---
 
@@ -14,28 +14,31 @@
 
 |Character|Player|Class|Key Info|
 |---|---|---|---|
-|**Ser Tessell Highfrost**|Paul|Life Cleric 6|Knight of Storm Riders, General of the Left, permanent scar, targeted by dormant Bane command (Tooo-Ah), Bane manifested physically through palm (S37), **seraph contact via ember fissure - "Kill them all" (S38)**; forced the Unknown Axe Fighter to withdraw with Command (S42); **First Lantern's Glaive (attuned) - the "First Light", subject of Ser Elenai's prophecy (S43)**|
+|**Ser Tessell Highfrost**|Paul|Life Cleric 6|Knight of Storm Riders, General of the Left, permanent scar, targeted by dormant Bane command (Tooo-Ah), Bane manifested physically through palm (S37), **seraph contact via ember fissure - "Kill them all" (S38)**; forced the Unknown Axe Fighter to withdraw with Command (S42); **First Lantern's Glaive (attuned) - the "First Light", subject of Ser Elenai's prophecy (S43)**; dueled [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]] - two natural-20 Guiding Bolts left him on 2 HP; **on 6 HP in combat at Blackthorn Hold (S44)**|
 |**Lady Odonia of Galantri**|Annie|Ranger 6|Lady of Sylobelle, Royal Advisor, General of the North, **Warg ability (even/odd control)**, dormant Bane command (kill Co'narr); **confessed to the party and Calen that she killed the king (S43)**|
-|**Elik'r Stormswallow**|Kieran|Paladin 6|Age 17, dragonborn, General of the Right, curse active (3 psychic when harming Elvva), missing pinky finger (S34), Mini Steve, **attuned to Stormswallow Longsword - Ember Wave ability (S40)**; Stormswallow Family Banner first planted (S42); **Guy 2 goat sidekick, shared with Elvva (S43)**|
+|**Elik'r Stormswallow**|Kieran|Paladin 6|Age 17, dragonborn, General of the Right, curse active (3 psychic when harming Elvva), missing pinky finger (S34), Mini Steve, **attuned to Stormswallow Longsword - Ember Wave ability (S40)**; Stormswallow Family Banner first planted (S42); **Guy 2 goat sidekick, shared with Elvva (S43)**; **killed Crown-loyal [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]] from behind with fire breath (S44)**|
 |**Tooo-Ah**|Joy|Monk 6|Aarakocra, Chariot General, brews magical teas, adopted Avicia, Horn of Winter Gale (S35), Ring of Intuition (S31); **killed Darius Kain (S38)**|
-|**Elvva Beltavar**|Shannon|Sorc 5/Lock 1|Age 217, drow, main DPS, **CRITICAL Bane corruption (Dragon's Breath now green Bane flame S36)**, Dragon's Tear gem, Wand of Dusk Veil (S36); **teleported to underground chamber by Ember Vein Envoy (S38); full party reunited**; Bane-green Fireball for 53 damage (S42); **Guy 2 goat sidekick, shared with Elik'r (S43)**|
+|**Elvva Beltavar**|Shannon|Sorc 5/Lock 1|Age 217, drow, main DPS, **CRITICAL Bane corruption (Dragon's Breath now green Bane flame S36)**, Dragon's Tear gem, Wand of Dusk Veil (S36); **teleported to underground chamber by Ember Vein Envoy (S38); full party reunited**; Bane-green Fireball for 53 damage (S42); **Guy 2 goat sidekick, shared with Elik'r (S43)**; exhaustion level 1 (S44)|
 
 **Former Member:** Ser Pas Rata (Deceased ~1 month ago) **Fate Unknown:** Liora Emberveil (appeared Fizwidget's Winter Realm S33, did not return S34)
 
 ---
 
-## Current Situation (Session 43)
+## Current Situation (Session 44)
 
-**Location:** On the road from [[Locations/Thalas'Miriel\|Thalas'Miriel]] towards [[Locations/Neverwinter\|Neverwinter]] (S43) **Status:** Marshals of the North, 732 troops + Seraphine (at Stormhold Keep); **104 of the [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]] (41 knights, 63 acolytes/squires) marching with the party under [[NPCs/Ser Alric Vayne\|Ser Alric Vayne]]** **Mission:** Rally the North - reach Neverwinter, counter Vaelorian's delegation, press [[NPCs/Calen Thorne\|Calen Thorne]]'s claim **Crisis:** None immediate; travel rolls pending
+**Location:** [[Locations/Blackthorn Hold\|Blackthorn Hold]], above the village of [[Locations/Briar Glen\|Briar Glen]] (off the north road beyond the [[Locations/Crossroads Inn\|Crossroads Inn]]) **Status:** In combat - [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]] killed [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]] after Tessell's duel; the Baron's guards and [[NPCs/Corvin Ashford\|Corvin Ashford]] have turned on the party; Tessell on 6 HP, last in initiative **Column:** [[NPCs/Ser Alric Vayne\|Ser Alric Vayne]] and the [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]] (less six men-at-arms sent back as scouts) marching on to [[Locations/Neverwinter\|Neverwinter]] with [[NPCs/Calen Thorne\|Calen Thorne]] and [[NPCs/Guy 2\|Guy 2]] **Mission:** Rally the North - reach Neverwinter, counter Vaelorian's delegation, press Calen's claim
 
 **Immediate Concerns:**
 
-- **The road to Neverwinter (S43):** d20/d12 travel rolls made but not yet resolved; delegation ahead of the party
+- **Combat at Blackthorn Hold (S44):** about six enemies (the Baron's guards and Corvin), all acting before Tessell (6 HP)
+- **A Crown-loyal Baron killed by the Crown's Marshals (S44):** consequences unknown
+- **Calen is being hunted (S44):** [[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]]'s riders (teal blue and burnt orange), employer unknown
+- **Garruk Haldorsson's company (S44):** 30 Nolunian axemen heading to Neverwinter; allegiance unknown
+- **The road to Neverwinter:** party detached from the column; delegation ahead
 - **Calen's claim (S43):** Silver Lantern backing secured; Calen does not want his brothers killed; [[NPCs/Edran Thorne\|Edran Thorne]], [[NPCs/Marek Thorne\|Marek Thorne]]'s mercenaries and the unnamed Regent stand in the way
 - **Pompaduke threatens Co'narr (S43):** "Tell that stubborn oaf I'm coming for him next"; message left on the Steve stone, no reply
 - **Unknown Axe Fighter at large (S42):** Wields The Bane; forced to withdraw by Command, undefeated
 - **Dragonclaw Isle revealed (S41):** [[NPCs/Ember Vein Envoy - Unnamed\|Ember Vein Envoy - unnamed]] named it as the location of "the other dragon"
-- **Tavern effects (S43):** most 24-hour ale/feast effects should have expired by the march - check with Ant (the floating tankard and moustaches were all 24 hours)
 - Sealed scroll from [[NPCs/Darius Kain\|Darius Kain]] still unread
 - Vaelorian's delegation to Neverwinter: Ticking clock - counters Rally the North mission directly
 - Elvva's Bane corruption CRITICAL (Dragon's Breath manifesting as green Bane flame S36)
@@ -43,7 +46,7 @@
 - Eastern Citadel fallen silent (strange creatures attacking)
 - Wyrm taken by Pompaduke (S39) - possibly tied to Dragonclaw Isle (S41)
 
-**Next Steps:** Resolve the journey; catch or counter Vaelorian's delegation; plan Calen's claim with the Silver Lanterns; read sealed scroll; reach Co'narr; investigate Dragonclaw Isle
+**Next Steps:** Survive Blackthorn Hold; settle Briar Glen; rejoin the column; catch or counter Vaelorian's delegation; plan Calen's claim with the Silver Lanterns; read sealed scroll; reach Co'narr; investigate Dragonclaw Isle
 
 ---
 
@@ -91,8 +94,8 @@
 
 ### Support
 
-- **Ser Alric Vayne** - **S37**: Former second in command, Order of the Silver Lantern; Crown loyalist; openly in command of the garrison (S41); **pledged the Order to Calen's claim and marches with the party - 104 strong (S43)**
-- **Calen Thorne** - **JOINED PARTY S40** (was "Brother Calen"): Combat-trained monk; bastard son of [[NPCs/Duke Alaric Thorne\|Duke Alaric Thorne]]; **confirmed intent to claim the Ducal throne (S41)**; **Silver Lantern backing secured (S43)**; abilities: Ice Blade (S41), Brace (S42)
+- **Ser Alric Vayne** - **S37**: Former second in command, Order of the Silver Lantern; Crown loyalist; openly in command of the garrison (S41); **pledged the Order to Calen's claim and marches with the party - 104 strong (S43)**; **leading the column on to Neverwinter while the party is detached (S44)**
+- **Calen Thorne** - **hunted by [[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]] (S44)**; **JOINED PARTY S40** (was "Brother Calen"): Combat-trained monk; bastard son of [[NPCs/Duke Alaric Thorne\|Duke Alaric Thorne]]; **confirmed intent to claim the Ducal throne (S41)**; **Silver Lantern backing secured (S43)**; abilities: Ice Blade (S41), Brace (S42)
 - **Lord Pompaduke the Third** - ~~Companion~~ **RECLASSIFIED ANTAGONIST (S39)** - see Key Antagonists
 - Sylobelle: Erland Greystone (mayor/investigator), Sofia (attack survivor), Terry (guard)
 - Squires: Alarin Moonwhisper (Tessell's), ~~Guy~~ (DEAD Session 22), Ser Garet (Elik'r's)
@@ -114,6 +117,12 @@
 - **Unknown Axe Fighter** - Magical 2H axe, about 7'5"; previously caught by Tessell searching [[NPCs/Countess Alyssa Crowsbane\|Countess Alyssa Crowsbane]]'s bedroom; full ebony plate; **wields The Bane - raised four undead champions, life drain, petrification (DC 16 Wis), three attacks a turn; forced to withdraw by Tessell's Command, undefeated and at large (S42)**
 - **Mysterious Skeletal Soldier** - Skeletal voice, departed in eerie green light
 - **Black Knight (Warhammer)** - Punch stopped mysteriously mid-air, departed in brownish light
+
+### Unknown Allegiance (Session 44)
+
+- **[[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]]** - leads ~10 riders in teal blue and burnt orange; hunting Calen for unnamed masters
+- **[[NPCs/Garruk Haldorsson\|Garruk Haldorsson]]** - axe-chief from [[Locations/Nolunia\|Nolunia]] of ~30 warriors on foot; heading to Neverwinter
+- **[[NPCs/Corvin Ashford\|Corvin Ashford]]** - Briar Glen rebel leader; turned on the party after the Baron's death (hostile in the current fight)
 
 ### Falcon Faction (Civil War)
 
@@ -137,15 +146,17 @@
 
 ## Key Locations
 
-**Current:** Road from [[Locations/Thalas'Miriel\|Thalas'Miriel]] to [[Locations/Neverwinter\|Neverwinter]] (S43) **Base:** Stormhold Keep (732 troops + Seraphine, official deed, walls under construction) **Next Destination:** Neverwinter (en route with the Silver Lanterns, S43)
+**Current:** [[Locations/Blackthorn Hold\|Blackthorn Hold]] above [[Locations/Briar Glen\|Briar Glen]] (S44) **Base:** Stormhold Keep (732 troops + Seraphine, official deed, walls under construction) **Next Destination:** Neverwinter (Silver Lantern column ahead on the road, S44)
 
-**Kingdoms:** Odessia (civil war 50/50 split), Nolunia (north), Immortal Draconic Empire (south hostile) **Cities:** Belendar (capital, secured), Neverwinter (northern duchy, first target, Iron Finch + Crimson Pike mercenaries there) **Towns:** Sylobelle (Odonia's seat, Lady Isolde mayor S31), Canathalas (port), Ulvenora (mining), **Thalas'Miriel (zombie incursion resolved S41; Falcon-aligned, Cathedral of Gentle Redemption)** **Inns:** Crossroads Inn (Burrow and Barrel Inn, visited S32), Secret Tavern Hideout **Dungeons:** Moth Queen Cavern (cleared S34), Fizwidget's Winter Realm (S33-35, resolved), Challenge Rooms, Underground Roads, Purple Dragonborn's Cavern, Stonereach Cavern (collapsed S31), [[Locations/Silver Lantern Garrison\|Silver Lantern Garrison]] (**allied, openly under Ser Alric Vayne's command S41**), [[Locations/Silver Lantern Garrison - Hidden Passage\|Silver Lantern Garrison - Hidden Passage]], [[Locations/Ember Vein Underground Complex\|Ember Vein Underground Complex]] (ancient cult site, cleared/abandoned S39), **[[Locations/Thalas'Miriel Cemetery\|Thalas'Miriel Cemetery]] (S41 - source of the zombie incursion; cleared S43)**, **[[Locations/Tomb of Ser Elenai\|Tomb of Ser Elenai]] (NEW S43 - founder's tomb below the mausoleum; trials completed)** **Critical:** Eastern Citadel (gone silent), Bane Watcher Citadel (island in central lake, urgent destination), **Dragonclaw Isle (NEW S41 - unvisited, location of "the other dragon")** **Destroyed:** Ser Silvar's Mansion (Session 22)
+**Kingdoms:** Odessia (civil war 50/50 split), Nolunia (north), Immortal Draconic Empire (south hostile) **Cities:** Belendar (capital, secured), Neverwinter (northern duchy, first target, Iron Finch + Crimson Pike mercenaries there) **Villages:** **[[Locations/Briar Glen\|Briar Glen]] (NEW S44 - partly burned by its Baron; Baron dead)** **Keeps:** **[[Locations/Blackthorn Hold\|Blackthorn Hold]] (NEW S44 - the dead Baron's seat; combat under way)** **Towns:** Sylobelle (Odonia's seat, Lady Isolde mayor S31), Canathalas (port), Ulvenora (mining), **Thalas'Miriel (zombie incursion resolved S41; Falcon-aligned, Cathedral of Gentle Redemption)** **Inns:** Crossroads Inn (Burrow and Barrel Inn, visited S32), Secret Tavern Hideout **Dungeons:** Moth Queen Cavern (cleared S34), Fizwidget's Winter Realm (S33-35, resolved), Challenge Rooms, Underground Roads, Purple Dragonborn's Cavern, Stonereach Cavern (collapsed S31), [[Locations/Silver Lantern Garrison\|Silver Lantern Garrison]] (**allied, openly under Ser Alric Vayne's command S41**), [[Locations/Silver Lantern Garrison - Hidden Passage\|Silver Lantern Garrison - Hidden Passage]], [[Locations/Ember Vein Underground Complex\|Ember Vein Underground Complex]] (ancient cult site, cleared/abandoned S39), **[[Locations/Thalas'Miriel Cemetery\|Thalas'Miriel Cemetery]] (S41 - source of the zombie incursion; cleared S43)**, **[[Locations/Tomb of Ser Elenai\|Tomb of Ser Elenai]] (NEW S43 - founder's tomb below the mausoleum; trials completed)** **Critical:** Eastern Citadel (gone silent), Bane Watcher Citadel (island in central lake, urgent destination), **Dragonclaw Isle (NEW S41 - unvisited, location of "the other dragon")** **Destroyed:** Ser Silvar's Mansion (Session 22)
 
 ---
 
 ## Critical Quests (Active)
 
-### PRIMARY MISSIONS (Session 43)
+### PRIMARY MISSIONS (Session 44)
+
+- **Briar Glen - The Baron and the Rebels** - **CRITICAL (NEW S44)**: survive the fight at Blackthorn Hold; deal with the Baron's death; Lysa and her father
 
 - **Rally the North** - **ACTIVE**: Marching to Neverwinter with 104 Silver Lanterns; secure Duke Alaric Thorne, press [[NPCs/Calen Thorne\|Calen Thorne]]'s claim, unite northern nobles for the Princess
 - **Counter Vaelorian's Delegation** - **CRITICAL**: Delegation ahead of the party on the road to Neverwinter
@@ -192,6 +203,12 @@
 
 - ✅ **Escape Shared Dream Vision** - Defeated Khorrak, solved forgiveness riddle (Co'narr's Bane Watcher training revealed Session 31)
 - ✅ **Survive Khorrak** - Two-phase boss battle completed
+
+### MYSTERIES (Session 44 Updates)
+
+- **Who is Hunting Calen? (NEW):** Lieutenant Garrick Voss's riders in teal blue and burnt orange
+- **Garruk Haldorsson's Company (NEW):** Nolunian war band bound for Neverwinter
+- **The Flower in the North (NEW):** flower symbols spreading along the road north (Briar Glen's thorned-rose rebels are unrelated)
 
 ### MYSTERIES (Session 43 Updates)
 
@@ -272,6 +289,7 @@
 - **Avicia's transformation ritual (S42 recap):** The two hooded figures alongside [[NPCs/Elincia Flowers\|Elincia Flowers]] were the [[NPCs/Mysterious Cloaked Man\|Mysterious Cloaked Man]] (casting the incantation) and the [[NPCs/Ember Vein Envoy - Unnamed\|Ember Vein Envoy - Unnamed]]
 - **Unknown Axe Fighter's nature (S42 - CRITICAL):** Wields [[NPCs/The Bane\|The Bane]] directly; can raise undead champions, drain life force and petrify; previously caught searching [[NPCs/Countess Alyssa Crowsbane\|Countess Alyssa Crowsbane]]'s bedroom
 - **Tessell is the "First Light" (S43):** Bearer of [[NPCs/Ser Elenai\|Ser Elenai]]'s glaive and subject of her centuries-old prophecy; recognised by the Order of the Silver Lantern but not its commander
+- **Elik'r killed a Crown-loyal noble (S44):** [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]], incinerated from behind at [[Locations/Blackthorn Hold\|Blackthorn Hold]]; his guards and the rebel Corvin saw it as dishonourable
 - **The Oathless (S42):** One of the four undead champions wore a deliberately defaced lantern emblem - possible fallen knight of the [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]]
 
 **KEY RELATIONSHIPS:**
@@ -424,10 +442,15 @@ _Each item has its own page with images and full abilities - follow the links be
 - **Session 41:** Zombie incursion at [[Locations/Thalas'Miriel\|Thalas'Miriel]] resolved, [[NPCs/Lord Pompaduke the Third\|Lord Pompaduke the Third]] escaped via decoy; party rested, then investigated a cemetery source of the incursion; confronted four Bane-aligned figures at a mausoleum - [[NPCs/Ember Vein Envoy - Unnamed\|Ember Vein Envoy - unnamed]] revealed Dragonclaw Isle, Pompaduke escaped again, [[NPCs/Mysterious Cloaked Man\|Mysterious Cloaked Man]] cast a necromancy spell and vanished; session ended on an unresolved combat cliffhanger against the [[NPCs/Unknown Axe Fighter\|Unknown Axe Fighter]]
 - **Session 42:** Single battle at the [[Locations/Thalas'Miriel Cemetery\|Thalas'Miriel Cemetery]] mausoleum - the [[NPCs/Unknown Axe Fighter\|Unknown Axe Fighter]] raised four undead champions with The Bane (all destroyed), drained life force to animate a tree, and downed [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]] before [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]]'s Command forced him to withdraw; Elik'r planted the Stormswallow Family Banner for the first time; a zombie horde was turned; [[NPCs/Lord Pompaduke the Third\|Lord Pompaduke the Third]] revealed to have been invisible on site throughout (cliffhanger)
 - **Session 43:** [[NPCs/Lord Pompaduke the Third\|Lord Pompaduke the Third]] left the cemetery threatening Co'narr; the mausoleum opened onto the [[Locations/Tomb of Ser Elenai\|Tomb of Ser Elenai]], founder of the [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]]; the party passed her five trials (Odonia confessing to killing the king) and [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]] was granted her glaive as the "First Light"; [[NPCs/Ser Alric Vayne\|Ser Alric Vayne]] pledged 104 of the Order to [[NPCs/Calen Thorne\|Calen Thorne]]'s claim; a magical ale night produced [[NPCs/Guy 2\|Guy 2]]; the party set out for [[Locations/Neverwinter\|Neverwinter]]
+- **Session 44:** On the road north, [[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]] came looking for [[NPCs/Calen Thorne\|Calen Thorne]] (hidden in the cart) and [[NPCs/Garruk Haldorsson\|Garruk Haldorsson]]'s axemen passed towards [[Locations/Neverwinter\|Neverwinter]]; the party detached to [[Locations/Briar Glen\|Briar Glen]], found the rebel [[NPCs/Corvin Ashford\|Corvin Ashford]], and brought him to [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]]; [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]] dueled the Baron to 2 HP, then [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]] burned him from behind - the guards and Corvin turned on the party (cliffhanger)
 
 ---
 
 ## Deceased (Notable)
+
+**Session 44:**
+
+- [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]] (Baron of [[Locations/Briar Glen\|Briar Glen]], Crown loyalist; killed by [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]]'s fire breath)
 
 **Session 42:**
 
@@ -470,13 +493,12 @@ _Each item has its own page with images and full abilities - follow the links be
 - Ser Pas Rata (Former party, ~1 month ago)
 - Ser Balthazar Thornwood (Wyvern shapeshifter, killed by Odonia)
 
-### Session 43 Immediate Decisions
+### Session 44 Immediate Decisions
 
-1. **The journey to [[Locations/Neverwinter\|Neverwinter]]** - resolve the travel rolls; catch or counter Vaelorian's delegation
-2. **How to press [[NPCs/Calen Thorne\|Calen Thorne]]'s claim** - with 104 Silver Lanterns, without killing his brothers
-3. **Read the sealed scroll** recovered from [[NPCs/Darius Kain\|Darius Kain]]'s body
-4. **Reach [[NPCs/Co'narr 'Banewatcher' Hyborian\|Co'narr 'Banewatcher' Hyborian]]** about Pompaduke's threat
-5. **Dragonclaw Isle** - when to go
+1. **The fight at [[Locations/Blackthorn Hold\|Blackthorn Hold]]** - fight, yield or talk down the Baron's guards and [[NPCs/Corvin Ashford\|Corvin Ashford]]
+2. **Briar Glen** - what happens to the village, the Hold's stores and the soldiers; [[NPCs/Lysa Throne\|Lysa Throne]] and her father
+3. **Rejoin the column** to [[Locations/Neverwinter\|Neverwinter]]; counter Vaelorian's delegation; who sent [[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]]?
+4. **How to press [[NPCs/Calen Thorne\|Calen Thorne]]'s claim**; the sealed scroll; [[NPCs/Co'narr 'Banewatcher' Hyborian\|Co'narr 'Banewatcher' Hyborian]]; Dragonclaw Isle
 
 ---
 
@@ -513,6 +535,12 @@ _Each item has its own page with images and full abilities - follow the links be
 - **Ser Elenai** (the First Lantern; spelled out E-L-E-N-A-I at the table; no surname) - **S43**
 - **Guy 2** (goat; also "Guy the Second" - NOT Gaitu, Guy Two) - **S43**
 - **Lord Pompaduke the Third** (also "Banjo Man", "Brother Algrim")
+- **Lieutenant Garrick Voss** (Garrick with C-K, spelled at the table) - **S44**
+- **Garruk Haldorsson** (double S - NOT Garrick, Geralt, Haldorson, Dawson) - **S44**
+- **Baron Edric Blackthorn** (as heard; NOT Ed, Edrik) - **S44; DECEASED**
+- **Corvin Ashford** (NOT Carvin, Corbin, Corbyn, Corbett) - **S44**
+- **Lysa Throne** (NOT Lisa, Lyser, Thorne, Thorn - no relation to the Neverwinter Thornes) - **S44**
+- **Mara** (Briar Glen healer - NOT to be confused with Captain Mara Veylan) - **S44**
 
 **Location Names:**
 
@@ -527,6 +555,8 @@ _Each item has its own page with images and full abilities - follow the links be
 - **Thalas'Miriel Cemetery** (working title until named in-world) - **NEW S41**
 - **Dragonclaw Isle** (unvisited - NOT Dragonclaw Island, Dragon Claw Isle) - **NEW S41**
 - **Tomb of Ser Elenai** (working title until named in-world) - **NEW S43**
+- **Briar Glen** (NOT Brian Glenn, Briarglen) - **NEW S44**
+- **Blackthorn Hold** (NOT Black Thorn, Blackcold) - **NEW S44**
 
 **Important Terms:**
 

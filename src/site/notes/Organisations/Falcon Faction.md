@@ -472,6 +472,12 @@
 - What are their goals?
 - Connection to The Bane?
 
+**The Flower in the North (Session 44):**
+
+- Flower symbols carved into trees along the road north far more often than expected, and stitched onto villagers' clothes in [[Locations/Briar Glen\|Briar Glen]]
+- Not every flower-like sign is Falcon: [[NPCs/Corvin Ashford\|Corvin Ashford]]'s rebels in Briar Glen wear a rose with thorns, taken from [[NPCs/Lysa Throne\|Lysa Throne]]'s surname, which only resembles the Falcon flower - they are unconnected to the Flowers
+- How much of the symbol on the road is real Falcon organisation is unknown
+
 **Northern Strategy:**
 
 - Will Falcon attempt to rally north?

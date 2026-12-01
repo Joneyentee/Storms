@@ -31,6 +31,7 @@ Young, fair-featured human male with light blonde hair and a toned, athletic bui
 - **S41:** Unleashed Ice Blade for the first time when swarmed at low HP (see [[General Files/Homebrew#Calen Thorne's Ice Blade\|Ice Blade]]); confirmed to [[Party Members/Tooo-Ah\|Tooo-Ah]] that he intends to claim the Ducal throne of [[Locations/Neverwinter\|Neverwinter]]
 - **S42:** Revealed **Brace** (see [[General Files/Homebrew#Calen Thorne's Brace\|Brace]]), setting himself behind [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]] shield-wall style for +2 AC; had 10 HP of life force torn from him by the [[NPCs/Unknown Axe Fighter\|Unknown Axe Fighter]] and took the backlash when the animated tree died; breathed a cone of [[Party Members/Elvva Beltavar\|Elvva Beltavar]]'s Dragon's Breath to destroy five zombies
 - **S43:** Identified [[NPCs/Ser Elenai\|Ser Elenai]] as the founder of the [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]]; was first onto the Courage plate in the [[Locations/Tomb of Ser Elenai\|Tomb of Ser Elenai]] and had to be pulled off by [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]]. Set out his family's position: his father supports the Crown by default but is on his last legs; [[NPCs/Edran Thorne\|Edran Thorne]] runs the duchy; [[NPCs/Marek Thorne\|Marek Thorne]] has just returned from mercenary work; Calen was sent to a monastery and has not seen his brothers in years. **Will put his own claim forward to the ducal throne and does not want to kill his brothers** (though accidents on the battlefield were joked about). His relationship with [[NPCs/Clara\|Clara]] is "a chat he'll need to have with her". Heard [[Party Members/Lady Odonia of Galantri\|Lady Odonia of Galantri]] confess to killing the king. **Now backed by the Order of the Silver Lantern**, which marches with the party to restore the duchy to him
+- **S44:** **Being hunted.** [[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]] and about ten riders in teal blue and burnt orange stopped the column looking for "a young blond monk" called Calen, to be brought back unharmed on the orders of unnamed people; [[Party Members/Elvva Beltavar\|Elvva Beltavar]] hid him in the cart. Chose to stay with the Silver Lantern column (and [[NPCs/Guy 2\|Guy 2]]) when the party detached to [[Locations/Briar Glen\|Briar Glen]]
 
 ### Relationships
 
@@ -40,6 +41,7 @@ Young, fair-featured human male with light blonde hair and a toned, athletic bui
 - Aligned with: [[Organisations/Riders of the Storm\|Riders of the Storm]] (joined as party member, S40)
 - Backed by: [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]] under [[NPCs/Ser Alric Vayne\|Ser Alric Vayne]] (S43)
 - Against: [[NPCs/Darius Kain\|Darius Kain]] (deceased S38)
+- Hunted by: [[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]] (employer unknown, S44)
 
 ### Appearances
 
@@ -51,6 +53,7 @@ Young, fair-featured human male with light blonde hair and a toned, athletic bui
 - [[Sessions/Session 41 - 11 July 2026\|Session 41 - 11 July 2026]] - Swarmed and near death in the [[Locations/Thalas'Miriel\|Thalas'Miriel]] town centre, detonated Ice Blade for 34 cold damage to friend and foe alike; told [[Party Members/Tooo-Ah\|Tooo-Ah]] he has decided to claim the Ducal throne; rode with the party to the cemetery
 - [[Sessions/Session 42 - 17 October 2026\|Session 42 - 17 October 2026]] - Fought at the [[Locations/Thalas'Miriel Cemetery\|Thalas'Miriel Cemetery]] mausoleum: braced [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]], hacked at the Bane-animated tree (one critical hit), and destroyed five zombies with a borrowed Dragon's Breath
 - [[Sessions/Session 43 - 14 November 2026\|Session 43 - 14 November 2026]] - Entered the [[Locations/Tomb of Ser Elenai\|Tomb of Ser Elenai]] with the party; named the founder; stepped onto the Courage plate first; laid out his claim and his family; gained the Silver Lanterns' backing; marched out towards [[Locations/Neverwinter\|Neverwinter]]
+- [[Sessions/Session 44 - 28 November 2026\|Session 44 - 28 November 2026]] - Hidden in the cart from [[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]], who was searching for him; stayed with the column when the party rode to [[Locations/Briar Glen\|Briar Glen]]
 
 ### Related Quests
 

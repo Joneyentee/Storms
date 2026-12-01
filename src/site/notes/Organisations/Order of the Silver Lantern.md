@@ -6,9 +6,15 @@
 **Alignment:** Crown loyalist - under [[NPCs/Ser Alric Vayne\|Ser Alric Vayne]]'s command at garrison level (S40) 
 **Base:** [[Locations/Thalas'Miriel\|Thalas'Miriel]] (garrison and smithy) 
 **Founded:** By [[NPCs/Ser Elenai\|Ser Elenai]], the First Lantern (centuries ago; date unknown) 
-**Current Status:** Under [[NPCs/Ser Alric Vayne\|Ser Alric Vayne]]; 104 of the Order (41 knights, 63 acolytes and squires) marching with the [[Organisations/Riders of the Storm\|Riders of the Storm]] to restore [[Locations/Neverwinter\|Neverwinter]] to [[NPCs/Calen Thorne\|Calen Thorne]] (S43); the founder's glaive now borne by [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]], the "First Light"
+**Current Status:** Under [[NPCs/Ser Alric Vayne\|Ser Alric Vayne]]; the column (104 at the start - 41 knights, 63 acolytes and squires - less six men-at-arms sent back down the road as scouts, S44) marching to restore [[Locations/Neverwinter\|Neverwinter]] to [[NPCs/Calen Thorne\|Calen Thorne]], with the party briefly detached at [[Locations/Briar Glen\|Briar Glen]]; the founder's glaive now borne by [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]], the "First Light"
 
 ---
+
+## Current Status (Session 44)
+
+- **On the march:** Ser Alric formed the column with knights and men-at-arms alternating down the line, led by [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]]
+- **Scouts:** after [[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]]'s riders passed, Elik'r asked Ser Alric to send scouts after them, as many as he saw fit. A knight was called up and six men-at-arms were sent back down the road; the column is six foot soldiers down, with Ser Alric and all the knights still marching
+- **Without the party:** when the party rode to [[Locations/Briar Glen\|Briar Glen]], the column carried on towards [[Locations/Neverwinter\|Neverwinter]] under Ser Alric, with [[NPCs/Calen Thorne\|Calen Thorne]] in the cart
 
 ## Current Status (Session 43)
 
@@ -79,11 +85,11 @@
 |**Founder (the First Lantern)**|[[NPCs/Ser Elenai\|Ser Elenai]]|Deceased (centuries ago); entombed in the [[Locations/Tomb of Ser Elenai\|Tomb of Ser Elenai]]|
 |**First Light (glaive bearer)**|[[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]]|Granted S43 - recognised by the Order; not in command|
 |**High Commander**|[[NPCs/Darius Kain\|Darius Kain]]|**Deceased (S38)** - killed by [[Party Members/Tooo-Ah\|Tooo-Ah]]; confirmed [[Organisations/Ember Vein\|Ember Vein]] operative|
-|**Former Second in Command, now in command**|[[NPCs/Ser Alric Vayne\|Ser Alric Vayne]]|**Active - in command; marching with the party to [[Locations/Neverwinter\|Neverwinter]] (S43)**|
+|**Former Second in Command, now in command**|[[NPCs/Ser Alric Vayne\|Ser Alric Vayne]]|**Active - in command; leading the column to [[Locations/Neverwinter\|Neverwinter]] (S44)**|
 |**Cathedral authority**|[[NPCs/High Luminary Aelthir Vaelorian\|High Luminary Aelthir Vaelorian]]|Commands the Order politically; status post-S38 unknown|
 |**Knights (Kain loyalists)**|Unknown (multiple)|Status uncertain - leaderless (S38)|
 |**Knights (Crown loyalists)**|~8 freed members|Active (S38) - rearguard with [[NPCs/Ser Alric Vayne\|Ser Alric Vayne]]|
-|**Marching force (S43)**|41 heavily armoured knights, 63 acolytes/squires|With the [[Organisations/Riders of the Storm\|Riders of the Storm]] towards [[Locations/Neverwinter\|Neverwinter]]; not all mounted|
+|**Marching force (S43)**|41 heavily armoured knights, 63 acolytes/squires|Towards [[Locations/Neverwinter\|Neverwinter]]; not all mounted; six men-at-arms sent back as scouts (S44)|
 
 ### Smithy Stock (S36 - subject to change)
 

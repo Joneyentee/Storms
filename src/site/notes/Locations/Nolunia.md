@@ -34,6 +34,10 @@ Northern territory of [[Locations/Eros\|Eros]]. Less a kingdom, more collection 
 
 Mainly humans and centaurs. Free peoples with independent governance. Mixed population across independent settlements.
 
+## Known Nolunians
+
+- [[NPCs/Garruk Haldorsson\|Garruk Haldorsson]] - axe-chief leading about 30 warriors south to [[Locations/Neverwinter\|Neverwinter]] (S44)
+
 ## Leadership
 
 - **No centralized ruler**

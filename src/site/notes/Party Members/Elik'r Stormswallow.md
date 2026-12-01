@@ -155,6 +155,8 @@ _Full details, abilities and images for each item are on its own linked page._
     
 - **[[Sessions/Session 43 - 14 November 2026\|Session 43 - 14 November 2026]]:** Compelled to attack [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]] (hit him with the sword hilt). Received [[NPCs/Lord Pompaduke the Third\|Lord Pompaduke the Third]]'s threat to pass on to [[NPCs/Co'narr 'Banewatcher' Hyborian\|Co'narr 'Banewatcher' Hyborian]] and later left it on the Steve stone as a message. Healed himself with Lay on Hands. In the [[Locations/Tomb of Ser Elenai\|Tomb of Ser Elenai]], pulled [[NPCs/Calen Thorne\|Calen Thorne]] off the Courage plate and took his place, rising against the crushing force to complete the Courage trial. At the tavern: Eloquia from the special ale, a danger-sensing moustache, and a **natural 20 spoken-word performance, "The Ballad of the First Lantern"**. Outlasted everyone but Elvva and woke with her and a baby goat - [[NPCs/Guy 2\|Guy 2]], now his canon sidekick.
     
+- **[[Sessions/Session 44 - 28 November 2026\|Session 44 - 28 November 2026]]:** At [[Locations/Blackthorn Hold\|Blackthorn Hold]], persuaded the rebel [[NPCs/Corvin Ashford\|Corvin Ashford]] (17) to come to the Baron under truce; stepped into [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]]'s duel with [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]] to shield Tessell as the Baron was about to make him yield, then **breathed fire into the Baron's turned back and incinerated him** - a Crown-loyal noble killed in the most unchivalrous way possible. The Baron's guards, and the rebel [[NPCs/Corvin Ashford\|Corvin Ashford]] the party had come to help, turned on the party.
+    
 
 ### Character Arc
 
@@ -253,6 +255,7 @@ Young paladin grappling with an ancient legacy he did not ask for. The [[NPCs/Pu
 - **Session 29:** Unique ability to communicate with Steve in supernatural realms (tactical advantage)
 - **Session 30:** Curse triggered in combat (friendly fire on Elvva), received genuine forgiveness but cannot forgive self, wasted Channel Divinity learning Khorrak's immunities
 - **Session 34:** Cut off pinky finger (left hand) drunk-carving potato girlfriend for Mini Steve (Natural 1), too drunk to notice until sobered up
+- **Session 44:** Killed [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]] from behind with his fire breath after the duel - the table's verdict: "the un-chivalrous dragonborn does it again". Consequences for a Paladin and a Marshal of the Crown are unknown
 
 ---
 

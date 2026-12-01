@@ -244,6 +244,12 @@ _For standard D&D 5E rules, see [[General Files/Game Mechanics - Reference\|Game
 - Standing from prone costs half movement, not an action
 - Spare the Dying stabilises the target; at this table the character was treated as conscious on 1 HP but still down
 
+### Travel Rolls (Sessions 43-44)
+
+- For long marches the DM asks each player for a straight d20 (nothing added), and a d12 at the start of the journey; together they set the column's pace and morale. In Session 44 they gave a pace "slightly below average" on both days
+- Long marches tire mounts and troops; the party chooses when to stop or force-march, and the leader rolls Survival to find a campsite
+- A poor night's sleep can cost a level of exhaustion (Session 44: [[Party Members/Elvva Beltavar\|Elvva Beltavar]], level 1 - disadvantage on ability checks for the day)
+
 ### Sidekicks (Session 43)
 
 - [[NPCs/Guy 2\|Guy 2]], a baby goat, is a canon sidekick shared by [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]] and [[Party Members/Elvva Beltavar\|Elvva Beltavar]]; either of them can command it on their turn (DM ruling)

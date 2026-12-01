@@ -10,6 +10,39 @@
 
 ---
 
+## Session 44 Mysteries
+
+### Who is Hunting Calen?
+
+**HIGH** | S44
+
+**Event:** On the road north, [[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]] and about ten riders in matching teal blue and burnt orange stopped the column looking for "a young blond monk" called Calen, to bring him back unharmed and without a spectacle. Voss would only say it was "a matter between the boy and the people who sent us". [[Party Members/Elvva Beltavar\|Elvva Beltavar]] hid [[NPCs/Calen Thorne\|Calen Thorne]] in the cart; Voss noticed something and rode south saying his men would check for themselves. Ser Alric sent six men-at-arms back down the road as scouts.
+
+**Key Questions:**
+
+- Whose colours are teal blue and burnt orange - [[NPCs/Edran Thorne\|Edran Thorne]], [[NPCs/Marek Thorne\|Marek Thorne]]'s mercenaries, the [[NPCs/Regent of Neverwinter\|Regent of Neverwinter]], Calen's monastery, or someone else?
+- Do they want Calen alive to use him, or to stop his claim?
+- What did the six scouts Ser Alric sent back find?
+
+**Related:** [[NPCs/Calen Thorne\|Calen Thorne]] | [[Locations/Neverwinter\|Neverwinter]] | [[Quests/Quests - Active#Rally the North\|Quests - Active#Rally the North]]
+
+---
+
+### Garruk Haldorsson's Company
+
+**MEDIUM** | S44
+
+**Event:** About 30 hardened, Viking-like axemen on foot, led by [[NPCs/Garruk Haldorsson\|Garruk Haldorsson]] of [[Locations/Nolunia\|Nolunia]], caught up with the party's camp, recognised them from the [[Locations/Belendar\|Belendar]] Grand Tournament, and said they would meet them in [[Locations/Neverwinter\|Neverwinter]].
+
+**Key Questions:**
+
+- Who has hired or summoned them, and whose side will they take in Neverwinter?
+- Why has a Nolunian company come south into the civil war?
+
+**Related:** [[NPCs/Garruk Haldorsson\|Garruk Haldorsson]] | [[Locations/Neverwinter\|Neverwinter]]
+
+---
+
 ## Session 43 Mysteries
 
 ### The Prophecy of the First Lantern

@@ -4,7 +4,7 @@
 
 ---
 
-**Session 43** | Marshals of the North | 732 troops + 104 Silver Lanterns marching with the party | War chest access
+**Session 44** | Marshals of the North | 732 troops + the Silver Lantern column marching to Neverwinter (party detached at Briar Glen) | War chest access
 
 > **Active** | [On Hold](Quests - On Hold.md) | [Mysteries](Quests - Mysteries.md)
 
@@ -34,10 +34,17 @@
 - [x] ~~Resolve the zombie incursion at [[Locations/Thalas'Miriel\|Thalas'Miriel]]~~ (S41 - [[NPCs/Lord Pompaduke the Third\|Lord Pompaduke the Third]] driven off, zombie horde destroyed)
 - [x] ~~Investigate the cemetery source of the zombie incursion~~ (S43 - [[NPCs/Lord Pompaduke the Third\|Lord Pompaduke the Third]] departed, horde crumbled to dust; mausoleum led to the [[Locations/Tomb of Ser Elenai\|Tomb of Ser Elenai]], trials completed)
 - [ ] **Investigate Dragonclaw Isle** (S41 - revealed as location of "the other dragon")
-- [ ] **Travel to Neverwinter** (S43 - under way with the Order; travel rolls pending)
+- [ ] **Travel to Neverwinter** (S44 - two days north, past the [[Locations/Crossroads Inn\|Crossroads Inn]]; pace slightly below average; the column continues under [[NPCs/Ser Alric Vayne\|Ser Alric Vayne]] while the party is detached at [[Locations/Briar Glen\|Briar Glen]])
 - [ ] Secure Duke Alaric Thorne's allegiance (key to northern support)
 - [ ] Rally undecided nobles before Falcon faction does
 - [ ] Establish defensive positions
+
+**Session 44 Intelligence - The Road North & Briar Glen:**
+
+- [[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]] and about ten riders in teal blue and burnt orange are hunting [[NPCs/Calen Thorne\|Calen Thorne]] for unnamed masters (see [[Quests/Quests - Mysteries#Who is Hunting Calen?\|Quests - Mysteries#Who is Hunting Calen?]]); Ser Alric sent six men-at-arms back down the road as scouts after them
+- [[NPCs/Garruk Haldorsson\|Garruk Haldorsson]]'s company of about 30 Nolunian axemen is heading to [[Locations/Neverwinter\|Neverwinter]] - allegiance unknown
+- More of the northern hamlets abandoned, fewer travellers, and flower symbols carved into trees far more often than expected
+- In [[Locations/Briar Glen\|Briar Glen]], Crown-loyal [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]] had sacked his own village hunting "flower" rebels; local rebels under [[NPCs/Corvin Ashford\|Corvin Ashford]] are unconnected to the Falcons - their thorned-rose sign (from [[NPCs/Lysa Throne\|Lysa Throne]]'s surname) only resembles the flower - see [[#Briar Glen - The Baron and the Rebels]]
 
 **Session 43 Intelligence - The First Lantern & Thalas'Miriel:**
 
@@ -217,6 +224,25 @@
 
 ---
 
+### Briar Glen - The Baron and the Rebels
+
+**CRITICAL** | NEW S44 | [[Locations/Briar Glen\|Briar Glen]] / [[Locations/Blackthorn Hold\|Blackthorn Hold]] - combat in progress
+
+**Situation:** [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]], loyal to the Crown Princess, taxed [[Locations/Briar Glen\|Briar Glen]] heavily and had his soldiers search and burn it for rebels. The party detached from the column to investigate. Former guard sergeant [[NPCs/Corvin Ashford\|Corvin Ashford]], leading local rebels against the taxes, came back to the Hold with them under truce. [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]] dueled the Baron for Corvin; after the duel [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]] breathed fire into the Baron's back and killed him. The Baron's guards and Corvin turned on the party.
+
+**Current Objectives:**
+
+- [x] ~~Find Corvin Ashford~~ (S44 - found at [[NPCs/Lysa Throne\|Lysa Throne]]'s farm; came to the Hold with hands loosely bound)
+- [ ] **Survive the fight in Blackthorn Hold's hall** (S44 - about six enemies, all acting before Tessell, who is on 6 HP)
+- [ ] Find out what happened to [[NPCs/Lysa Throne\|Lysa Throne]] and her father (the Baron implied his guards had gone to them - assumed, unconfirmed)
+- [ ] Decide what becomes of Briar Glen, the Hold's stores and its soldiers now the Baron is dead
+- [ ] Bring medical supplies and food to [[NPCs/Mara\|Mara]]'s infirmary (requested S44)
+- [ ] Rejoin the Silver Lantern column on the road to [[Locations/Neverwinter\|Neverwinter]]
+
+**Consequences to watch:** a Crown-loyal noble killed by the Crown's own Marshals, in a way his men saw as dishonourable.
+
+---
+
 ## CRITICAL PRIORITIES
 
 ### Eagle vs Falcon Faction War
@@ -247,6 +273,8 @@
 - [ ] Locate and defeat Elincia Flowers
 - [ ] Protect Avicia (rightful heir, identity secret)
 - [ ] Determine meaning of "the kingdom will be ours"
+
+**Session 44:** In the north, flower symbols are being carved and stitched far more widely than expected. (Corvin Ashford's band in Briar Glen wears a thorned rose that only resembles the flower and is unrelated). A Crown-loyal Baron, [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]], was killed by [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]].
 
 **Party Role:** Marshals of the North with 732 troops, authority to execute rebels.
 
@@ -380,15 +408,16 @@
 
 ## NEXT SESSION IMMEDIATE PRIORITIES
 
-1. **The road to [[Locations/Neverwinter\|Neverwinter]]** — travel rolls pending; catch or counter Vaelorian's delegation before it reaches the Duke
-2. **Plan Calen's claim** — with 104 Silver Lanterns behind him; [[NPCs/Edran Thorne\|Edran Thorne]], [[NPCs/Marek Thorne\|Marek Thorne]]'s mercenaries and the unnamed Regent stand in the way
-3. **Read the sealed scroll** recovered from [[NPCs/Darius Kain\|Darius Kain]]'s body
-4. **Reach [[NPCs/Co'narr 'Banewatcher' Hyborian\|Co'narr 'Banewatcher' Hyborian]]** — Pompaduke says he is coming for him next
-5. **Investigate Dragonclaw Isle** — location of "the other dragon" (S41)
-6. **Learn the First Lantern's Glaive in play** — Lantern's Sanctuary and Warding Glow; what the "First Light" role means
+1. **Survive Blackthorn Hold** — combat against the Baron's guards and [[NPCs/Corvin Ashford\|Corvin Ashford]]; Tessell on 6 HP and last in initiative
+2. **Briar Glen aftermath** — the Baron's death, Lysa and her father, the village
+3. **Rejoin the column to [[Locations/Neverwinter\|Neverwinter]]** — catch or counter Vaelorian's delegation; who sent [[NPCs/Lieutenant Garrick Voss\|Lieutenant Garrick Voss]] after Calen?
+4. **Plan Calen's claim** — with 104 Silver Lanterns behind him; [[NPCs/Edran Thorne\|Edran Thorne]], [[NPCs/Marek Thorne\|Marek Thorne]]'s mercenaries and the unnamed Regent stand in the way
+5. **Read the sealed scroll** recovered from [[NPCs/Darius Kain\|Darius Kain]]'s body
+6. **Reach [[NPCs/Co'narr 'Banewatcher' Hyborian\|Co'narr 'Banewatcher' Hyborian]]** — Pompaduke says he is coming for him next
+7. **Investigate Dragonclaw Isle** — location of "the other dragon" (S41)
 
 ---
 
-**Last Updated:** Session 43
+**Last Updated:** Session 44
 
 > **Active** | [On Hold](Quests - On Hold.md) | [Mysteries](Quests - Mysteries.md)

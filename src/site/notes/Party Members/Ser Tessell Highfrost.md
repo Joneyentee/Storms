@@ -259,6 +259,8 @@ Tessell now keeps the veil tucked into his robes, using it in moments of prayer,
     
 - **[[Sessions/Session 43 - 14 November 2026\|Session 43 - 14 November 2026]]:** Attacked by compelled allies (Elik'r's hilt-punch, Odonia's slap - caught) as the S42 effect played out. Heard a goddess's voice telling him to go straight ahead, prayed open the mausoleum's lantern door and found the [[Locations/Tomb of Ser Elenai\|Tomb of Ser Elenai]], whose prophecy names him. Completed the Mercy trial (110 silver into the offering bowl - 10, then 100) and answered the lantern's riddle. **[[NPCs/Ser Elenai\|Ser Elenai]]'s voice named him worthy and her glaive flew to his hand - he is now the "First Light"**; attuned to it during the long rest. Persuaded [[NPCs/Ser Alric Vayne\|Ser Alric Vayne]] to commit the [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]] to [[NPCs/Calen Thorne\|Calen Thorne]]'s claim after Tooo-Ah's natural 1. In the tavern: a glass-shattering burp and a talking stomach.
     
+- **[[Sessions/Session 44 - 28 November 2026\|Session 44 - 28 November 2026]]:** Led the [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]] column north as the First Light. Challenged [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]] of [[Locations/Briar Glen\|Briar Glen]] to a duel for the rebel [[NPCs/Corvin Ashford\|Corvin Ashford]] - his first formal duel - and hit him with two natural-20 Guiding Bolts in a row (52 and 58 damage), leaving him on 2 HP; as the Baron was about to make him yield, Elik'r stepped in and shielded him, and Elik'r's fire breath ended it. Finished the session on 6 HP, last in initiative against the Baron's guards.
+    
 
 ### Character Arc
 

@@ -64,6 +64,10 @@ Ruled by [[NPCs/Duke Alaric Thorne\|Duke Alaric Thorne]] for 8 decades (80 years
 - [[NPCs/Captain Mara Veylan\|Captain Mara Veylan]] (Iron Finch Company) - hired, reliable
 - [[NPCs/Captain Rhyla Garron\|Captain Rhyla Garron]] (Crimson Pike) - hired, no permanent allegiance
 
+**Converging on Neverwinter (Session 44):**
+- [[NPCs/Garruk Haldorsson\|Garruk Haldorsson]]'s company of about 30 Nolunian axemen, allegiance unknown, said they would meet the party there
+- The [[Organisations/Order of the Silver Lantern\|Order of the Silver Lantern]] column under [[NPCs/Ser Alric Vayne\|Ser Alric Vayne]] is marching there with [[NPCs/Calen Thorne\|Calen Thorne]]
+
 **Political Situation:**
 - Old duke with crippled leg
 - Three sons with different strengths
@@ -95,6 +99,8 @@ Ruled by [[NPCs/Duke Alaric Thorne\|Duke Alaric Thorne]] for 8 decades (80 years
 ## Appearances
 
 - **[[Sessions/Session 26 - 16 July 2025\|Session 26 - 16 July 2025]]** - Identified by [[NPCs/Eldrin Oakenhart\|Eldrin Oakenhart]] as first strategic target for rallying north. Recommended because Duke Alaric Thorne is highest-ranking northern noble and Neverwinter is biggest settlement in northern region. Party commissioned to secure alliance as Marshals of the North.
+
+- **[[Sessions/Session 44 - 28 November 2026\|Session 44 - 28 November 2026]]** - Party and the Silver Lantern column en route; [[NPCs/Garruk Haldorsson\|Garruk Haldorsson]]'s company heading there ahead of them
 
 ## Related Quests
 

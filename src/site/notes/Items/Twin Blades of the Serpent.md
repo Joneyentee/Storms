@@ -2,7 +2,6 @@
 {"dg-publish":true,"permalink":"/items/twin-blades-of-the-serpent/"}
 ---
 
-[![twin_blades_of_the_serpent.png|300](/img/user/Images/twin_blades_of_the_serpent.png)](https://swallow-brigade.netlify.app/img/user/images/twin_blades_of_the_serpent.png)
 [![twin_blades_of_the_serpent_card.jpeg|300](/img/user/Images/twin_blades_of_the_serpent_card.jpeg)](https://swallow-brigade.netlify.app/img/user/images/twin_blades_of_the_serpent_card.jpeg)
 
 **Owner:** [[Party Members/Lady Odonia of Galantri\|Lady Odonia of Galantri]] | **Type:** Weapon (pair of shortswords) | **Rarity:** Rare

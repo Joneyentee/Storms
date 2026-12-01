@@ -6,6 +6,18 @@
 
 ---
 
+#### Session 44
+
+**Session 44 - Twin Twenties** - In his first formal duel, [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]] rolled back-to-back natural 20s with Guiding Bolt for 52 and 58 damage, leaving [[NPCs/Baron Edric Blackthorn\|Baron Edric Blackthorn]] on 2 hit points.
+
+**Session 44 - Flame Kiss** - As the Baron turned his back to claim his prisoner, [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]] breathed fire into it and incinerated him, turning the Baron's guards and the rebel the party had come to help against them in one breath.
+
+**Session 44 - Let Me Translate** - [[NPCs/Lysa Throne\|Lysa Throne]] backed away in fright from [[Party Members/Elik'r Stormswallow\|Elik'r Stormswallow]]'s kindly meant reassurance in Draconic-accented Common, until [[Party Members/Elvva Beltavar\|Elvva Beltavar]] took over and won her round with a 26.
+
+**Session 44 - Don't Touch the Axeman** - [[Party Members/Lady Odonia of Galantri\|Lady Odonia of Galantri]] gave [[NPCs/Garruk Haldorsson\|Garruk Haldorsson]] a friendly pat on the shoulder and was slammed into the road for 6 damage before he had even thought about it.
+
+---
+
 #### Session 43
 
 **Session 43 - The First Light** - [[NPCs/Ser Elenai\|Ser Elenai]]'s spirit named [[Party Members/Ser Tessell Highfrost\|Ser Tessell Highfrost]] worthy of her glaive after fondly listing his castle faceplant and his "dealings" with a certain Countess, then advised him not to fall at the Countess's feet again because it "rather undermines this occasion".
